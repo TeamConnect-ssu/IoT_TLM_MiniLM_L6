@@ -1,0 +1,15 @@
+{
+  "text": "turn on the living room light",
+  "intent": "TURN_ON_LIGHT",
+  "confidence": 0.98,
+  "slots": [
+    {
+      "slot_type": "location_name",
+      "slot_value": "living room"
+    },
+    {
+      "slot_type": "device_type",
+      "slot_value": "light"
+    }
+  ]
+}
